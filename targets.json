@@ -1,0 +1,91 @@
+{
+  "Wildberries": {
+    "product_id": [
+      ["products", 0, "id"]
+    ],
+    "name": [
+      ["products", 0, "name"]
+    ],
+    "price_with_bank": [
+      "h2.mo-typography_colors_accent",
+      "ins[class*='priceBlockFinalPrice']"
+    ],
+    "price_without_bank": [
+      ["products", 0, "sizes", 0, "price", "product"]
+    ],
+    "original_price": [
+      ["products", 0, "sizes", 0, "price", "basic"]
+    ],
+    "dest": [
+      []
+    ],
+    "brand": [
+      ["products", 0, "brand"]
+    ],
+    "feedbacks": [
+      ["products", 0, "feedbacks"]
+    ],
+    "rating": [
+      ["products", 0, "rating"]
+    ],
+    "totalQuantity": [
+      ["products", 0, "totalQuantity"]
+    ],
+    "stocks": [
+      ["products", 0, "sizes", 0, "stocks", 0, "qty"]
+    ],
+    "supplier": [
+      ["products", 0, "supplier"]
+    ],
+    "supplierRating": [
+      ["products", 0, "supplierRating"]
+    ],
+    "target": [
+      "/__internal/u-card/cards/v4/detail"
+    ]
+  },
+  "Ozon": {
+    "product_id": [
+      ["widgetStates", "webGallery-3311626-default-1", "sku"]
+    ],
+    "name": [
+      ["seo", "meta", 9, "content"]
+    ],
+    "price_with_bank": [
+      ["widgetStates", "webPrice-3121879-default-1", "cardPrice"]
+    ],
+    "price_without_bank": [
+      ["widgetStates", "webPrice-3121879-default-1", "price"]
+    ],
+    "original_price": [
+      ["widgetStates", "webPrice-3121879-default-1", "originalPrice"]
+    ],
+    "dest": [
+      []
+    ],
+    "brand": [
+      ["seo", "script", 0, "innerHTML", "brand"]
+    ],
+    "feedbacks": [
+      ["seo", "script", 0, "innerHTML", "aggregateRating", "reviewCount"]
+    ],
+    "rating": [
+      ["seo", "script", 0, "innerHTML", "aggregateRating", "ratingValue"]
+    ],
+    "totalQuantity": [
+      []
+    ],
+    "stocks": [
+      []
+    ],
+    "supplier": [
+      ["widgetStates", "webStickyProducts-726428-default-1", "seller", "name"]
+    ],
+    "supplierRating": [
+      ["widgetStates", "webCurrentSeller-7772769-default-1", "rating", "title", "text"]
+    ],
+    "target": [
+      "webPrice-3121879-default-1", "cardPrice", "originalPrice"
+    ]
+  }
+}

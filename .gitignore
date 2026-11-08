@@ -1,0 +1,9 @@
+#Envivoremt files
+__pycache__/
+.idea/
+.venv/
+venv/
+
+#Project files
+plots/
+products.xlsx
